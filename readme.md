@@ -99,7 +99,9 @@ A curated list of awesome [ASD-B](https://en.wikipedia.org/wiki/Automatic_Depend
 - [Plane.watch](https://www.plane.watch) - A community hosted flight tracker.
 - [www.live-military-mode-s.eu](https://www.live-military-mode-s.eu) - A community driven flight tracker that is focused at tracking military aircraft.
 - [adsb.chaos-consulting.de](https://adsb.chaos-consulting.de) - A non-commercial tracker for flights, ships, and radiosondes managed by enthusiasts. Focuses on the contributions of individual feeding stations.
+- [FRL Radar](https://frlradar.nl/) - Non-commercial amateur radio network for ADS-B, MLAT, ACARS and AIS around the North Sea, with GPS interference monitoring.
 
+### Non-profits
 ### Non-profits
 
 <!-- List non-profit ADS-B aggregators. -->
