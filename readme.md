@@ -102,7 +102,6 @@ A curated list of awesome [ASD-B](https://en.wikipedia.org/wiki/Automatic_Depend
 - [FRL Radar](https://frlradar.nl/) - Non-commercial amateur radio network for ADS-B, MLAT, ACARS and AIS around the North Sea, with GPS interference monitoring.
 
 ### Non-profits
-### Non-profits
 
 <!-- List non-profit ADS-B aggregators. -->
 
