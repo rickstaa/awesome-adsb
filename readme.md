@@ -172,6 +172,7 @@ A curated list of awesome [ASD-B](https://en.wikipedia.org/wiki/Automatic_Depend
 
 ## ADS-B Derived Data
 - [aircraft-flight-schedules](https://github.com/MrAirspace/aircraft-flight-schedules) - Open-source datasets featuring global, high-level flight schedules extracted from worldwide aircraft ADS-B position transmissions (2024+ onwards). Covers all flights globally as long as within coverage of the [ADSBlol](https://adsb.lol/) initiative.
+- [OPDI - Open Performance Data Initiative](https://www.opdi.aero/) - Open daily flight lists and, for every flight, its events from off-block to in-block: taxiing and runway use, take-off and landing, top of climb and descent, level-offs, flight level and FIR crossings, holdings, point merge and go-arounds, with measurements. Derived from OpenSky Network ADS-B data. Covers flights worldwide where OpenSky receives ADS-B; free for non-profit research and education.
 
 ## Hardware
 
