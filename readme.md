@@ -158,6 +158,7 @@ A curated list of awesome [ASD-B](https://en.wikipedia.org/wiki/Automatic_Depend
 - [Grafana](https://grafana.com/) - Open source analytics and monitoring solution for every database.
 - [AndrewCTF/velocity](https://github.com/AndrewCTF/velocity) - A self-hosted flight and ship tracker on a 3D globe that records every position it sees so you can replay any moment, and folds in your own receiver's tar1090 or readsb feed.
 - [blindp3w/readsbstats](https://github.com/blindp3w/readsbstats) - Self-hosted flight history and statistics web UI for readsb. Stores positions in SQLite with per-flight track maps, a flagged aircraft gallery, a watchlist, a Telegram bot and receiver metrics.
+- [StrausbergAutomationWorks/LiveTrackAircraft](https://github.com/StrausbergAutomationWorks/LiveTrackAircraft) - A Home Assistant integration that puts live aircraft from adsb.fi and adsb.lol on your map, each drawn by type and heading, with its operator and, when known, its route.
 
 ### Apps
 
