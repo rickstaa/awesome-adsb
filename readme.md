@@ -172,6 +172,7 @@ A curated list of awesome [ASD-B](https://en.wikipedia.org/wiki/Automatic_Depend
 
 ## ADS-B Derived Data
 - [aircraft-flight-schedules](https://github.com/MrAirspace/aircraft-flight-schedules) - Open-source datasets featuring global, high-level flight schedules extracted from worldwide aircraft ADS-B position transmissions (2024+ onwards). Covers all flights globally as long as within coverage of the [ADSBlol](https://adsb.lol/) initiative.
+- [Planesmap open data](https://planesmap.com/en/open-data/) - Loud aircraft per day and night around 83 airports in 17 countries, estimated for 633 towns from 12 months of [ADSB.lol](https://adsb.lol) archives (CSV, ODbL).
 
 ## Hardware
 
