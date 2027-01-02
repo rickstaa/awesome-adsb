@@ -172,6 +172,7 @@ A curated list of awesome [ASD-B](https://en.wikipedia.org/wiki/Automatic_Depend
 
 ## ADS-B Derived Data
 - [aircraft-flight-schedules](https://github.com/MrAirspace/aircraft-flight-schedules) - Open-source datasets featuring global, high-level flight schedules extracted from worldwide aircraft ADS-B position transmissions (2024+ onwards). Covers all flights globally as long as within coverage of the [ADSBlol](https://adsb.lol/) initiative.
+- [Flyprint Sky](https://github.com/billpwchan/flyprint/tree/main/sky) - Daily index of the [ADSBlol](https://adsb.lol/) archive since February 2023: wheels-off and wheels-on times, aircraft and route of each airline flight, and where its trace lies, so one flight's path is a small range request instead of a day's download. Includes a Python lookup script.
 
 ## Hardware
 
